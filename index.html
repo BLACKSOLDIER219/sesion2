@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Registro</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <main class="card">
+    <h1>Crear cuenta</h1>
+    <form id="registerForm" novalidate>
+      <label>Nombre completo
+        <input type="text" id="fullName" required placeholder="Ej: Ana María">
+      </label>
+      <label>Correo (usuario)
+        <input type="email" id="email" required placeholder="ejemplo@dominio.com">
+      </label>
+      <label>Celular
+        <input type="text" id="phone" required placeholder="Ej: 76543210">
+      </label>
+      <label>Contraseña
+        <div class="pwd">
+          <input type="password" id="password" required placeholder="Mínimo 6 con mayus, minus, dígito y símbolo">
+          <button type="button" id="togglePwd">👁</button>
+        </div>
+      </label>
+
+      <button type="submit">Registrar</button>
+      <p id="regMsg" class="msg"></p>
+    </form>
+    <nav>
+      <a href="login.html">Ya tengo cuenta</a>
+    </nav>
+  </main>
+  <script src="auth.js"></script>
+  <script>
+    initRegister();
+  </script>
+</body>
+</html>
